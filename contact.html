@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Respire Vert | Contact</title>
+    <meta name="description" content="Contacte l'equipe Respire Vert." />
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <header class="site-header page-nav">
+      <a class="brand" href="index.html" aria-label="Respire Vert">
+        <span class="brand-mark" aria-hidden="true">RV</span>
+        <span>Respire Vert</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#enjeux">Enjeux</a>
+        <a href="index.html#solutions">Solutions</a>
+        <a href="inscription.html">Inscription</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero contact-hero">
+        <div class="page-hero-content reveal">
+          <p class="eyebrow">Nous contacter</p>
+          <h1>Une question, une idee, une action locale?</h1>
+          <p>
+            Envoie un message pour proposer une initiative, demander des conseils
+            ou organiser une activite de sensibilisation.
+          </p>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <div class="contact-layout">
+          <form class="form-panel reveal" id="contact-form">
+            <label>
+              Nom complet
+              <input type="text" name="name" placeholder="Votre nom" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="exemple@email.com" required />
+            </label>
+            <label>
+              Sujet
+              <select name="subject" required>
+                <option value="">Choisir un sujet</option>
+                <option>Projet scolaire</option>
+                <option>Action de quartier</option>
+                <option>Question environnementale</option>
+                <option>Autre demande</option>
+              </select>
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="6" placeholder="Ecrivez votre message..." required></textarea>
+            </label>
+            <button class="button primary" type="submit">Envoyer le message</button>
+            <p class="form-status" id="contact-status" aria-live="polite"></p>
+          </form>
+
+          <aside class="info-panel reveal">
+            <h2>Coordonnees</h2>
+            <p>Respire Vert accompagne les petites actions qui rendent les lieux de vie plus propres.</p>
+            <dl>
+              <div>
+                <dt>Email</dt>
+                <dd>contact@respirevert.local</dd>
+              </div>
+              <div>
+                <dt>Disponibilite</dt>
+                <dd>Lundi a vendredi, 9h - 17h</dd>
+              </div>
+              <div>
+                <dt>Priorite</dt>
+                <dd>Education, recyclage, espaces verts et eau propre.</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Respire Vert</strong>
+        <p>Merci de faire avancer les idees utiles.</p>
+      </div>
+      <a href="index.html">Retour a l'accueil</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

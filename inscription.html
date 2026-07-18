@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Respire Vert | Inscription</title>
+    <meta name="description" content="Cree ton profil et suis tes actions ecologiques." />
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="inscription.css" />
+  </head>
+  <body>
+    <header class="site-header page-nav">
+      <a class="brand" href="index.html" aria-label="Respire Vert">
+        <span class="brand-mark" aria-hidden="true">RV</span>
+        <span>Respire Vert</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#enjeux">Enjeux</a>
+        <a href="index.html#solutions">Solutions</a>
+        <a class="active" href="inscription.html">Inscription</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero signup-hero">
+        <div class="page-hero-content reveal">
+          <p class="eyebrow">Inscription</p>
+          <h1>Ton profil et ton tableau de bord ecologique.</h1>
+          <p>
+            Renseigne quelques informations, coche les actions realisees, puis
+            suis ton avancement en direct.
+          </p>
+        </div>
+      </section>
+
+      <section class="dashboard-shell">
+        <aside class="profile-panel reveal">
+          <div class="avatar" id="profile-avatar">RV</div>
+          <h2 id="profile-name">Nouveau membre</h2>
+          <p id="profile-city">Ville non indiquee</p>
+          <div class="profile-facts">
+            <span id="profile-level">Niveau debutant</span>
+            <span id="profile-goal">Objectif: 4 actions</span>
+          </div>
+
+          <form class="profile-form" id="profile-form">
+            <label>
+              Nom
+              <input id="name-input" type="text" placeholder="Votre nom" required />
+            </label>
+            <label>
+              Ville
+              <input id="city-input" type="text" placeholder="Votre ville" required />
+            </label>
+            <label>
+              Objectif d'actions
+              <input id="goal-input" type="number" min="1" max="12" value="4" />
+            </label>
+            <button class="button primary" type="submit">Enregistrer le profil</button>
+          </form>
+        </aside>
+
+        <section class="dashboard-panel reveal" aria-labelledby="dashboard-title">
+          <div class="dashboard-heading">
+            <div>
+              <p class="eyebrow">Tableau de bord</p>
+              <h2 id="dashboard-title">Actions realisees</h2>
+            </div>
+            <div class="progress-ring" aria-label="Progression">
+              <span id="progress-value">0%</span>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <strong id="done-count">0</strong>
+              <span>actions terminees</span>
+            </div>
+            <div class="stat-card">
+              <strong id="impact-score">0</strong>
+              <span>points d'impact</span>
+            </div>
+            <div class="stat-card">
+              <strong id="remaining-count">4</strong>
+              <span>actions restantes</span>
+            </div>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-bar" id="progress-bar"></div>
+          </div>
+
+          <div class="task-list" id="task-list">
+            <label class="task-card">
+              <input type="checkbox" data-points="10" value="Douche courte" />
+              <span>
+                <strong>Reduire sa douche de 2 minutes</strong>
+                <small>10 points - economie d'eau et d'energie</small>
+              </span>
+            </label>
+            <label class="task-card">
+              <input type="checkbox" data-points="15" value="Trajet doux" />
+              <span>
+                <strong>Faire un trajet a pied ou a velo</strong>
+                <small>15 points - moins de pollution</small>
+              </span>
+            </label>
+            <label class="task-card">
+              <input type="checkbox" data-points="12" value="Objet repare" />
+              <span>
+                <strong>Reparer ou donner un objet</strong>
+                <small>12 points - moins de dechets</small>
+              </span>
+            </label>
+            <label class="task-card">
+              <input type="checkbox" data-points="8" value="Dechets ramasses" />
+              <span>
+                <strong>Ramasser 5 dechets dehors</strong>
+                <small>8 points - espace public plus propre</small>
+              </span>
+            </label>
+            <label class="task-card">
+              <input type="checkbox" data-points="14" value="Repas vegetal" />
+              <span>
+                <strong>Manger un repas vegetal</strong>
+                <small>14 points - impact alimentaire reduit</small>
+              </span>
+            </label>
+            <label class="task-card">
+              <input type="checkbox" data-points="16" value="Graine plantee" />
+              <span>
+                <strong>Planter une graine locale</strong>
+                <small>16 points - biodiversite</small>
+              </span>
+            </label>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Respire Vert</strong>
+        <p>Ton tableau de bord est sauvegarde dans ce navigateur.</p>
+      </div>
+      <a href="contact.html">Nous contacter</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
